@@ -160,9 +160,8 @@ buscarProyecto.addEventListener('input', () => {
 const textoAnimado = document.getElementById('textoAnimado');
 
 const profesionesEdu = [
-  'Configurador de Minecraft',
-  'Director creativo',
-  'Desarrollador de bots Discord',
+  'Developer',
+  'Configurador',
   'Roleplayer'
 ];
 
